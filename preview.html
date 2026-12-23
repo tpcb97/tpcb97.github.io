@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>양주성 — Producer / Music Director</title>
+<link rel="icon" type="image/x-icon" href="images/site/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="images/site/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/site/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/site/favicon-180.png">
+<meta name="description" content="양주성(Juseong Yang) - Producer / Music Director Portfolio">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://tpcb97.github.io/">
+<meta property="og:title" content="양주성 — Producer / Music Director">
+<meta property="og:description" content="양주성(Juseong Yang) - Producer / Music Director Portfolio">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tpcb97.github.io/">
+<meta property="og:site_name" content="양주성 — Producer / Music Director">
+<meta property="og:image" content="https://tpcb97.github.io/images/site/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="양주성 — Producer / Music Director">
+<meta name="twitter:description" content="양주성(Juseong Yang) - Producer / Music Director Portfolio">
+<meta name="twitter:image" content="https://tpcb97.github.io/images/site/og-image.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap">
+<style>
+/* 글자 크기: 13 / 16 / 트랙 제목(--t, 세 카테고리 공통) / 소개·다음 트랙(--l) / 이름(--xl). 카테고리 차이는 줄 간격으로 낸다. 빨강(--rec)은 헤더와 '지금' 표시에만 쓴다 */
+:root{color-scheme:only dark;--bg:#0A0A0A;--fg:#F2F1EC;--muted:#9A9A94;--line:#2A2A28;--rec:#FF3B30;
+  --s:13px;--m:16px;--l:clamp(20px,1.8vw,26px);--t:clamp(18px,1.55vw,22px);--xl:clamp(46px,6.4vw,92px);--x:clamp(20px,5vw,72px);--bar:48px}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 24px);overflow-x:clip}
+body{background:var(--bg);color:var(--fg);font:400 var(--m)/1.6 'Futura','Jost','Pretendard',sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid var(--fg);outline-offset:4px}
+h1,h2,h3{font-weight:500;letter-spacing:-.01em}ul,ol{list-style:none}img{display:block;max-width:100%}
+.s{font-size:var(--s);letter-spacing:.03em;color:var(--muted)}
+.sub{font-size:.82em;color:var(--muted)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ul{display:inline-flex;align-items:center;min-height:44px}.ul span{border-bottom:1px solid;padding-bottom:2px}
+.ul:hover{color:var(--fg)}
+[hidden]{display:none!important}
+
+/* 전광판: 기존 사이트와 같은 크기와 속도 */
+.marquee{background:var(--rec);overflow:hidden;white-space:nowrap;padding:11px 0;height:50px;position:relative}
+.marquee::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(10,10,10,.85),rgba(10,10,10,0));pointer-events:none}
+.track{display:inline-flex;align-items:center;animation:run 101s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track img{height:22px;margin:0 36px;position:relative;top:3px;max-width:none}
+@keyframes run{to{transform:translateX(-50%)}}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding:12px var(--x) 0}
+.top img{height:44px}
+.top nav{display:flex;gap:clamp(14px,2.4vw,32px)}
+.top nav a{font-size:var(--s);letter-spacing:.04em;padding:12px 0;color:var(--muted)}.top nav a:hover{color:var(--fg)}
+
+/* 트랜스포트 바: REC, 타임코드, 지금 위치 */
+.bar{position:sticky;top:0;z-index:5;height:var(--bar);display:flex;align-items:center;gap:10px;padding:0 var(--x);background:var(--bg);font-size:var(--s);letter-spacing:.05em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--rec);animation:blink 1.6s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+.back{display:inline-flex;align-items:center;margin-right:14px;min-height:44px}.back:hover{color:var(--muted)}
+.where{flex:0 1 auto;margin-left:auto;color:var(--muted);overflow:hidden;text-overflow:ellipsis}.where i{font-style:normal}.where b{font-weight:500;color:var(--fg);margin-left:10px}
+
+/* 모바일은 촘촘하게, 화면이 넓어질수록 숨 쉴 자리를 더 준다 */
+.hero{padding:clamp(32px,6.4vw,96px) var(--x) 0}
+.hero h1{font-size:var(--xl);line-height:1;letter-spacing:-.02em;display:flex;flex-wrap:wrap;align-items:baseline;gap:.12em .32em}
+.hero h1 span{font-size:.5em;font-weight:700;letter-spacing:-.01em}
+.hero p{margin-top:clamp(16px,2vw,30px);font-size:clamp(16px,1.4vw,20px);color:var(--muted)}
+
+/* 구역은 여백으로만, 선은 트랙 사이에만 */
+.cat{padding:0 var(--x);margin-top:clamp(72px,8vw,120px)}
+.cat:first-child{margin-top:clamp(40px,8.4vw,128px)}
+.cat header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 24px;margin-bottom:12px}
+.cat h2{font-size:var(--m)}
+.artist{font-size:var(--m);font-weight:700;margin:36px 0 6px}.artist:first-child{margin-top:12px}
+.row{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:0 16px;align-items:baseline;padding:14px 0;transition:color .2s}
+li+li .row{border-top:1px solid var(--line)}
+.row .t{font-size:var(--t);word-break:keep-all;overflow-wrap:anywhere;line-height:1.3}
+.released .row{padding:10px 0}
+.archive .row{padding:15px 0}
+.big .row{padding:17px 0}
+.big .t{font-weight:500;letter-spacing:-.01em}
+.playing .row:not(.now){color:#A09F99}
+.row .n{font-variant-numeric:tabular-nums;transition:color .2s}
+.row.now .n{color:var(--rec)}.row.now .y{color:var(--fg)}
+
+.about,.contact{padding:0 var(--x);margin-top:clamp(110px,12vw,180px)}
+.about h2,.contact h2{font-size:var(--m);margin-bottom:12px}
+.about p{font-size:var(--l);line-height:1.4}
+.contact h2{font-size:clamp(36px,4.6vw,66px);line-height:1.1;letter-spacing:-.02em;margin-bottom:28px}
+.contact a{display:grid;grid-template-columns:110px minmax(0,1fr);align-items:baseline;padding:9px 0;overflow-wrap:anywhere;width:fit-content;max-width:100%}
+.contact a:hover span:last-child{text-decoration:underline;text-underline-offset:4px}
+footer{display:flex;justify-content:space-between;padding:clamp(72px,8vw,120px) var(--x) 28px}
+
+/* 상세: 제목 → 역할 → 결과물 → 설명 → 스틸 */
+.d{padding:clamp(16px,2vw,28px) var(--x) 0}
+.d h1{font-size:clamp(27px,3.2vw,46px);line-height:1.2;word-break:keep-all;overflow-wrap:anywhere;max-width:1100px}
+.role{margin-top:10px;color:var(--muted)}
+.out{margin-top:clamp(22px,2.4vw,32px)}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}
+.vids>*{grid-column:1/-1}.vids>*+*{grid-column:auto}
+.vid{display:block;width:100%}
+.vids>.vid:first-child{max-width:max(min(100%,640px),calc((100vh - 290px)*16/9))}
+.vids>.vid.tall:first-child{max-width:360px}
+.scr{display:block;position:relative;aspect-ratio:16/9;background:#161615;overflow:hidden}.tall .scr{aspect-ratio:9/16}
+.scr img,.scr iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.scr i{position:absolute;left:20px;bottom:20px;width:56px;height:56px;border-radius:50%;background:var(--fg);transition:transform .2s}
+.scr i::after{content:"";position:absolute;left:22px;top:17px;border:solid transparent;border-width:11px 0 11px 17px;border-left-color:var(--bg)}
+.scr em{position:absolute;left:92px;bottom:36px;font-style:normal}
+.vid:hover .scr i{transform:scale(1.08)}
+.vid>.s{display:block;margin-top:10px}
+.info{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px clamp(32px,6vw,96px);margin-top:clamp(48px,5vw,72px);align-items:start}
+.info p{max-width:680px;line-height:1.75;word-break:keep-all}.info p+p{margin-top:14px;color:var(--muted);line-height:1.6}
+dl.f div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:4px 0;align-items:baseline}
+dl.f dd{word-break:keep-all;overflow-wrap:anywhere}
+.stills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:clamp(56px,6vw,88px)}
+.out .stills,.out.stills{margin-top:clamp(22px,2.4vw,32px)}
+.stills img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+.stills .p{grid-row:span 2}.stills .p img{aspect-ratio:auto;height:auto}
+.stills.posters{grid-template-columns:repeat(auto-fit,minmax(0,440px))}
+.cr{margin-top:clamp(72px,8vw,120px)}.cr h2{font-size:var(--m);margin-bottom:20px}
+.cr section+section{margin-top:32px}.cr h3{font-size:var(--m);margin-bottom:8px}
+.cr dl.f div{grid-template-columns:220px minmax(0,1fr)}.cr dd{display:flex;flex-wrap:wrap;gap:2px 20px}
+.next{display:block;margin-top:clamp(96px,11vw,168px)}.next b{display:block;font-size:var(--l);font-weight:500;line-height:1.3;margin-top:4px;word-break:keep-all}
+.next:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.cv section{margin-top:clamp(56px,6vw,88px)}.cv h2{font-size:var(--m);margin-bottom:12px}
+.cv li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 16px;padding:7px 0;align-items:baseline}
+.cv li .s{overflow-wrap:anywhere}.cv li div .s{display:block}
+
+@media(max-width:720px){
+  .back:not([hidden])~.where i{display:none}
+  .top img{height:38px}.row{grid-template-columns:32px minmax(0,1fr) auto;gap:0 10px}
+  .released .row{padding:11px 0}
+  .info{grid-template-columns:minmax(0,1fr)}.stills{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .vids>*+*{grid-column:1/-1}.vids>.vid:first-child{max-width:100%}.vids>.vid.tall:first-child{max-width:300px}
+  .cr dl.f div,dl.f div{grid-template-columns:104px minmax(0,1fr)}
+}
+@supports(padding:max(0px)){:root{--x:max(clamp(20px,5vw,72px),env(safe-area-inset-left),env(safe-area-inset-right))}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="intro">
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+<div class="top"><img src="images/site/logo.png" alt="양주성 (Juseong Yang) — thursdaypizzaclubboy">
+<nav aria-label="주 메뉴"><a href="#work">WORK</a><a href="#about">ABOUT</a><a href="#cv">CV</a><a href="#contact">CONTACT</a></nav></div>
+</div>
+<div class="bar"><a class="back" id="back" href="#" hidden>← WORK</a><span class="dot"></span><span id="rec">REC</span><span id="tc">00:00:00</span><span class="where" id="where"></span></div>
+
+<main id="home">
+<section class="hero"><h1>양주성 <span>Juseong Yang</span></h1><p>@thursdaypizzaclubboy — Producer / Music Director</p></section>
+<div id="work"></div>
+<section class="about" id="about"><h2>About</h2><p>B.M. Music Composition | Chung-Ang University</p><a class="ul" href="#cv"><span>CV ↗</span></a></section>
+<section class="contact" id="contact"><h2>Let's work<br>together.</h2>
+<a href="mailto:jasonn5249@gmail.com"><span class="s">EMAIL</span><span>jasonn5249@gmail.com</span></a>
+<a href="https://instagram.com/thursdaypizzaclubboy" target="_blank" rel="noopener"><span class="s">INSTAGRAM</span><span>@thursdaypizzaclubboy</span></a>
+<a href="https://on.soundcloud.com/1hfAq8b7t710CsDYQt" target="_blank" rel="noopener"><span class="s">SOUNDCLOUD</span><span>on.soundcloud.com/1hfAq8b7t710CsDYQt</span></a>
+</section>
+</main>
+<main id="detail" hidden></main>
+<footer class="s"><span>© <span id="year">2026</span> Juseong Yang</span><span>SEOUL, KR</span></footer>
+
+<script id="projects-data" type="application/json">[{"id":"gapi2026","order":1,"listTitle":"[조계사] Blooming Peace : 가피(加被, GAPI)","yearLabel":"2026","eyebrow":"CLIENT · 대한불교조계종","headerTitle":"Blooming Peace : 가피(加被, GAPI) — 천 년의 평화, 빛으로 깨어나다","metaRows":[{"label":"PERFORMANCE","value":"08.15 — 08.17.2026"},{"label":"VENUE","value":"조계사 총무원 로비"},{"label":"CATEGORY","value":"Commissioned Work"},{"label":"ROLE","value":"Music Director / Sound Artist"}],"aboutKr":"조계사 총무원 로비에서 열린 이머시브 미디어아트 공연 'Blooming Peace : 가피(加被, GAPI)' — 음악감독 및 사운드 아티스트","aboutEn":"Music director and sound artist for 'Blooming Peace : GAPI', an immersive media art performance held in the lobby of the Jogye Order headquarters at Jogyesa Temple, Seoul","note":"Performance 08.15 – 08.17.2026 · 조계사 총무원 로비","videos":[{"label":"01","id":"e7fw2ZwTFmc"}],"images":[{"src":"images/gapi2026/01.jpg","alt":"Blooming Peace : 가피(GAPI) 공식 포스터","poster":true},{"src":"images/gapi2026/02.jpg","alt":"가피(GAPI) 공연 현장 — 붉은 태양 영상과 두 무용수","poster":false},{"src":"images/gapi2026/03.jpg","alt":"가피(GAPI) 공연 현장 — 관음보살 영상과 세 무용수의 군무","poster":false},{"src":"images/gapi2026/04.jpg","alt":"가피(GAPI) 공연 현장 — 가피 타이틀 영상과 연꽃등을 든 세 무용수","poster":false},{"src":"images/gapi2026/05.jpg","alt":"가피(GAPI) 공연 현장 — 푸른빛 영상과 연꽃등을 든 세 무용수","poster":false},{"src":"images/gapi2026/06.jpg","alt":"가피(GAPI) 공연 현장 — 안개와 빛 사이의 무용수","poster":false},{"src":"images/gapi2026/07.jpg","alt":"가피(GAPI) 공연 현장 — 두 팔을 든 무용수와 바닥 조명","poster":false},{"src":"images/gapi2026/08.jpg","alt":"가피(GAPI) 공연 현장 — 달 영상을 향해 선 무용수","poster":false},{"src":"images/gapi2026/09.jpg","alt":"가피(GAPI) 공연 현장 — 별빛 같은 바닥 조명과 두 무용수","poster":false},{"src":"images/gapi2026/10.jpg","alt":"가피(GAPI) 공연 현장 — 달 영상 앞에 선 무용수의 뒷모습","poster":false},{"src":"images/gapi2026/11.jpg","alt":"가피(GAPI) 공연 현장 — 달 영상과 안개 속 독무","poster":false}],"instagram":"https://www.instagram.com/reel/De0YH2AxEpU/","credits":[{"items":[{"role":"Support","people":[{"name":"서울특별시"}]},{"role":"Host · Organizer · Co-Planning","people":[{"name":"마인드 디자인","instagram":"minddesign_kr"}]},{"role":"Client","people":[{"name":"대한불교조계종"}]}]},{"title":"LIGHTCHASERS","subtitle":"함께 빛을 쫓는 사람들","items":[{"role":"Media Art Group","people":[{"name":"Lightchaser","instagram":"lightchaser.kr"}]},{"role":"Executive Director","people":[{"name":"유환 YOUHWAN","instagram":"hwan.mediaart"}]},{"role":"Visual Director","people":[{"name":"송문경","instagram":"moonkyongsong"}]},{"role":"Visual Artist","people":[{"name":"유환","instagram":"hwan.mediaart"},{"name":"송문경","instagram":"moonkyongsong"},{"name":"김동한","instagram":"eastern_mw"}]},{"role":"Lighting Artist","people":[{"name":"유환","instagram":"hwan.mediaart"}]},{"role":"Sound Artist","people":[{"name":"양주성","instagram":["juseonghi","thursdaypizzaclubboy"]}]},{"role":"Movement Director","people":[{"name":"변가빈","instagram":"blueish_leau"}]},{"role":"Choreography Director","people":[{"name":"김다현","instagram":"frei_dah"}]},{"role":"Performer","people":[{"name":"김다인","instagram":"d____in_"},{"name":"김초희","instagram":"c0511h"},{"name":"이수현","instagram":"_ssu_.h"}]},{"role":"Installation","people":[{"name":"유진석","instagram":"poom_yoo"}]},{"role":"Editor","people":[{"name":"이수현","instagram":"ol_soo"}]}]},{"items":[{"role":"Costume Design","people":[{"name":"슬기로운 의상생활","instagram":"s2021k.s0901k"}]},{"role":"Cinematography & Editing","people":[{"name":"김민수","instagram":"kkum.hesse"}]},{"role":"Photography","people":[{"name":"김두호","instagram":"dancers_domain"}]}]}]},{"id":"seoullight2025","order":2,"listTitle":"[2025 서울라이트 광화문] 빛의 향연 Feast of Light","yearLabel":"2025–26","eyebrow":"2025 서울라이트 광화문 · 광화문광장","headerTitle":"2025 서울라이트 광화문 미디어파사드 — 빛의 향연 Feast of Light","metaRows":[{"label":"EXHIBITION","value":"12.12.2025 — 01.04.2026"},{"label":"VENUE","value":"광화문광장"},{"label":"CATEGORY","value":"Commissioned Work"},{"label":"ROLE","value":"Music &amp; Sound Design"}],"aboutKr":"2025 서울라이트 광화문 미디어파사드 '빛의 향연 Feast of Light' — 음악 및 사운드 디자인 제작","aboutEn":"Music production and sound design for '빛의 향연 Feast of Light', the 2025 Seoul Light Gwanghwamun media facade at Gwanghwamun Square","note":"Exhibition 12.12.2025 – 01.04.2026 · 광화문광장","videos":[{"label":"01","id":"zaD6kmzSoDg"}],"images":[{"src":"images/seoullight2025/01.jpg","alt":"2025 서울라이트 광화문 공식 포스터","poster":true},{"src":"images/seoullight2025/02.jpg","alt":"광화문 미디어파사드 — 빛의 향연 연출 장면 1","poster":false},{"src":"images/seoullight2025/03.jpg","alt":"광화문 미디어파사드 — 빛의 향연 연출 장면 2","poster":false},{"src":"images/seoullight2025/04.jpg","alt":"광화문 미디어파사드 — 빛의 향연 연출 장면 3","poster":false},{"src":"images/seoullight2025/05.jpg","alt":"광화문 미디어파사드 — 빛의 향연 연출 장면 4","poster":false},{"src":"images/seoullight2025/06.jpg","alt":"광화문 미디어파사드 — 빛의 향연 연출 장면 5","poster":false},{"src":"images/seoullight2025/07.jpg","alt":"광화문 미디어파사드 — 빛의 향연 연출 장면 6","poster":false}]},{"id":"baekje2025","order":3,"listTitle":"[2025 제 71회 백제문화제] 음악감독 & 미디어파사드","yearLabel":"2025","eyebrow":"2025 제 71회 백제문화제 · 부여 사비궁","headerTitle":"2025 제 71회 백제문화제 — 부여 사비궁","metaRows":[{"label":"EXHIBITION","value":"10.03 — 10.12.2025"},{"label":"VENUE","value":"부여 사비궁"},{"label":"CATEGORY","value":"Commissioned Work"},{"label":"ROLE","value":"Music Director &amp; Media Facade Music Production"},{"label":"ROLE","value":"Theme Exhibition Hall 4 — Music Production &amp; Sound Design"},{"label":"ROLE","value":"Audio Multichannel Direction &amp; Production"}],"aboutKr":"2025년 부여 사비궁에서 개최된 제71회 백제문화제 음악감독 및 미디어파사드 음악 제작, 주제전시관 4관 음악 제작 및 사운드디자인, 오디오 멀티채널 연출 및 제작","aboutEn":"Music Director and media facade music production for the 71st Baekje Cultural Festival at Sabigung, Buyeo — including music production &amp; sound design for Theme Exhibition Hall 4, and audio multichannel direction &amp; production","note":"Exhibition 10.03 – 10.12.2025 · Buyeo Sabigung","videos":[{"label":"01","id":"YvqFUwMCQ04"}],"images":[{"src":"images/baekje2025/01.jpg","alt":"제71회 백제문화제 공식 포스터","poster":true},{"src":"images/baekje2025/02.jpg","alt":"백제문화제 주제전시관 미디어파사드 설치 전경","poster":false},{"src":"images/baekje2025/03.jpg","alt":"백제문화제 주제전시관 미디어파사드 설치 전경 2","poster":false},{"src":"images/baekje2025/04.jpg","alt":"백제문화제 미디어파사드 근접 연출 장면","poster":false},{"src":"images/baekje2025/05.jpg","alt":"백제문화제 미디어파사드 조명 연출 장면","poster":false}]},{"id":"youthday","order":4,"listTitle":"[2025 청년의 날] 무엽목(無葉木)","yearLabel":"2025","eyebrow":"CLIENT · 청와대","headerTitle":"2025 청년의 날 '청년이 있어' 기념식 미디어파사드 [무엽목(無葉木)]","metaRows":[{"label":"EVENT DATE","value":"09.20.2025"},{"label":"VENUE","value":"청와대 녹지원"},{"label":"CATEGORY","value":"Commissioned Work"},{"label":"ROLE","value":"Music &amp; Sound Design"}],"aboutKr":"2025 청년의 날 '청년이 있어' 기념식 미디어파사드 [무엽목(無葉木)] 음악 및 사운드 디자인 제작","aboutEn":"Music production and sound design for the [Mueyeobmok] media facade at the 2025 Korea Youth Day ceremony, held at Cheong Wa Dae's Nokjiwon garden","note":"Event Date 09.20.2025 · Cheong Wa Dae Nokjiwon","videos":[{"label":"01","id":"Cs11yF_S9_c"}],"images":[{"src":"images/youthday/01.jpg","alt":"2025 청년의 날 포스터","poster":true}]},{"id":"lotte","order":5,"listTitle":"[롯데월드몰] Wonderful Showtime","yearLabel":"2024–25","eyebrow":"CLIENT · LOTTE MULSAN","headerTitle":"Wonderful Showtime — 롯데월드몰 크리스마스 마켓 미디어파사드","metaRows":[{"label":"EXHIBITION","value":"11.20.2024 — 01.05.2025"},{"label":"CATEGORY","value":"Commissioned Work"},{"label":"ROLE","value":"Carol Arrangement &amp; Music Production"},{"label":"COLLABORATION","value":"aplan-company"}],"aboutKr":"롯데월드몰 크리스마스 마켓 미디어파사드 'Wonderful Showtime' — 캐롤 편곡 및 음원 제작","aboutEn":"Carol arrangement and music production for the 'Wonderful Showtime' Christmas market media facade at Lotte World Mall","note":"Exhibition 11.20.2024 – 01.05.2025","videos":[{"label":"01","id":"QUY7UyB3fug"}],"images":[{"src":"images/lotte/01.jpg","alt":"롯데월드몰 크리스마스 마켓 미디어파사드","poster":false},{"src":"images/lotte/02.jpg","alt":"롯데월드몰 크리스마스 마켓 미디어파사드","poster":false},{"src":"images/lotte/03.jpg","alt":"롯데월드몰 크리스마스 마켓 야간 전경","poster":false},{"src":"images/lotte/04.jpg","alt":"롯데월드몰 크리스마스 마켓 항공뷰","poster":false}]},{"id":"starbucks","order":6,"listTitle":"[스타벅스] 더춘천 의암호 R점 미디어파사드","yearLabel":"2024","eyebrow":"CLIENT · STARBUCKS","headerTitle":"더춘천 의암호 R점 — Media Facade","metaRows":[{"label":"EXHIBITION","value":"10.2024 —"},{"label":"CATEGORY","value":"Commissioned Work"},{"label":"ROLE","value":"Music / Sound"},{"label":"COLLABORATION","value":"aplan-company"}],"aboutKr":"스타벅스 더춘천 의암호 R점 미디어파사드 음악 제작","aboutEn":"Music Production for Starbucks Reserve The Chuncheon Uiam Lake media facade","note":"Exhibition Start 10.2024","videos":[{"label":"01","id":"O0ybDHQhRy4"}],"images":[{"src":"images/starbucks/01.jpg","alt":"스타벅스 더춘천 의암호 R점 미디어파사드","poster":false},{"src":"images/starbucks/02.jpg","alt":"스타벅스 더춘천 의암호 R점 미디어파사드","poster":false},{"src":"images/starbucks/03.jpg","alt":"스타벅스 더춘천 의암호 R점 미디어파사드","poster":false},{"src":"images/starbucks/04.jpg","alt":"스타벅스 더춘천 의암호 R점 미디어파사드","poster":false},{"src":"images/starbucks/05.jpg","alt":"스타벅스 더춘천 의암호 R점 미디어파사드","poster":false},{"src":"images/starbucks/06.jpg","alt":"스타벅스 더춘천 의암호 R점 미디어파사드","poster":false},{"src":"images/starbucks/07.jpg","alt":"스타벅스 더춘천 의암호 R점 미디어파사드","poster":false},{"src":"images/starbucks/08.jpg","alt":"스타벅스 더춘천 의암호 R점 미디어파사드","poster":false},{"src":"images/starbucks/09.jpg","alt":"스타벅스 더춘천 의암호 R점 미디어파사드","poster":false}]},{"id":"jeonju","order":7,"listTitle":"[2024 전주 전동성당] 빛의 동행","yearLabel":"2024","eyebrow":"2024 전동성당 · 빛의 동행","headerTitle":"전주 전동성당 미디어파사드","metaRows":[{"label":"EXHIBITION","value":"10.04 — 10.27.2024"},{"label":"CATEGORY","value":"Commissioned Work"},{"label":"ROLE","value":"Music Production & Sound Design (1–4부)"},{"label":"ROLE","value":"Mix & Mastering (1–5부 전체)"}],"aboutKr":"2024 전주 전동성당 미디어파사드 '빛의 동행' — 1, 2, 3, 4부 음악 제작 및 사운드 디자인, 1부부터 5부까지 전체 파사드 음악 믹스/마스터링","aboutEn":"'Light's Companion' media facade at Jeonju Jeondong Cathedral — Music production &amp; sound design for parts 1–4, mix and mastering for the entire facade score across all 5 parts","note":"Exhibition 10.04 – 10.27.2024","videos":[{"label":"01","id":"PaoKsPll_5M"}],"images":[{"src":"images/jeonju/01.jpg","alt":"2024 전주 전동성당 빛의 동행 포스터","poster":true},{"src":"images/jeonju/02.jpg","alt":"전동성당 미디어파사드","poster":false},{"src":"images/jeonju/03.jpg","alt":"전동성당 미디어파사드","poster":false},{"src":"images/jeonju/04.jpg","alt":"전동성당 미디어파사드","poster":false},{"src":"images/jeonju/05.jpg","alt":"전동성당 미디어파사드","poster":false},{"src":"images/jeonju/06.jpg","alt":"전동성당 미디어파사드 전경","poster":false},{"src":"images/jeonju/07.jpg","alt":"전동성당 미디어파사드 관람객","poster":false}]},{"id":"samsung","order":8,"listTitle":"[삼성전자] YOUMAKE","yearLabel":"2024","eyebrow":"CLIENT · SAMSUNG ELECTRONICS","headerTitle":"YOUMAKE","metaRows":[{"label":"ON AIR","value":"05.31.2024"},{"label":"CATEGORY","value":"Commissioned Work"},{"label":"ROLE","value":"Music / Sound"}],"aboutKr":"삼성전자 [YOUMAKE] 캠페인 음악 제작","aboutEn":"Music production for Samsung Electronics' [YOUMAKE] campaign","note":"On Air 05.31.2024 · Instagram Ad","videos":[{"label":"01","id":"o_4tG_3dBsc","vertical":true}],"images":[],"instagram":"https://www.instagram.com/reel/C7n6qOCJT_1/"},{"id":"samyang","order":9,"listTitle":"[삼양그룹] 그 느낌, 어쩌면 삼양때문일지도 헌팅편","yearLabel":"2024","eyebrow":"CLIENT · SAMYANG GROUP","headerTitle":"그 느낌, 어쩌면 삼양때문일지도 — 헌팅편","metaRows":[{"label":"ON AIR","value":"05.02.2024"},{"label":"CATEGORY","value":"Commissioned Work"},{"label":"ROLE","value":"Music / Sound"}],"aboutKr":"삼양그룹 광고 캠페인 음악 제작","aboutEn":"Music production for Samyang Group's advertising campaign","note":"On Air 05.02.2024","videos":[{"label":"01 — FULL VER.","id":"cc3PvG9xAtY"},{"label":"02","id":"wilGAKzo1vY"},{"label":"03","id":"aRNgWNxIrTE"}],"images":[]}]</script>
+<script id="released-data" type="application/json">[{"id":"yoondambecc-02","order":3,"artistName":"윤담백(YOON DAMBECC)","listTitle":"DAMBECC OPPA(Feat. HAILIE)","yearLabel":"2025","trackTitle":"DAMBECC OPPA(Feat. HAILIE)","releaseTitle":"DAMBECC OPPA(Feat. HAILIE)","releaseDate":"2025-06-04","spotify":"https://open.spotify.com/track/5uM8htsxJz4S2pugv1M1QT","youtubeMusic":"https://music.youtube.com/watch?v=vZUGP3tB6Eo","role":"Composer / 작곡, 편곡","artistOrder":2,"artistSortIndex":0,"releaseType":"Single"},{"id":"yoondambecc-01","order":8,"artistName":"윤담백(YOON DAMBECC)","listTitle":"어쩌다 마주친 교대역 2번 출구에서(Kyodae station Exit 2)(Feat.ahxnrx)","yearLabel":"2023","trackTitle":"어쩌다 마주친 교대역 2번 출구에서(Kyodae station Exit 2)(Feat.ahxnrx)","releaseTitle":"어쩌다 마주친 교대역 2번 출구에서(Kyodae station Exit 2)(Feat.ahxnrx)","releaseDate":"2023-11-21","spotify":"https://open.spotify.com/track/5McFHQ4I32tXZempeBv41a","youtubeMusic":"https://music.youtube.com/watch?v=G63IrY_3x1c","role":"Composer / 작곡, 편곡","artistOrder":1,"artistSortIndex":0,"releaseType":"Single"},{"id":"hoti-08","order":1,"artistName":"HOTI","listTitle":"MUTE","yearLabel":"2026","trackTitle":"MUTE","releaseTitle":"5분만","releaseDate":"2026-04-24","spotify":"https://open.spotify.com/track/2eI1VzYvOWeV9DcnIMg5Oc","youtubeMusic":"https://music.youtube.com/watch?v=xNBoLasu0ME","role":"Composer / 작곡, 편곡","artistOrder":8,"artistSortIndex":1,"releaseType":"EP"},{"id":"hoti-07","order":2,"artistName":"HOTI","listTitle":"핫쵸코","yearLabel":"2025","trackTitle":"핫쵸코","releaseTitle":"핫쵸코","releaseDate":"2025-07-25","spotify":"https://open.spotify.com/track/4IW2q7v9fQ0IYlKZOWi542","youtubeMusic":"https://music.youtube.com/watch?v=FkG2fZ6qyuI","role":"Composer / 작곡, 편곡","artistOrder":7,"artistSortIndex":1,"releaseType":"EP"},{"id":"hoti-06","order":4,"artistName":"HOTI","listTitle":"지나간다 겨울","yearLabel":"2024","trackTitle":"지나간다 겨울","releaseTitle":"힙합호팝","releaseDate":"2024-12-17","spotify":"https://open.spotify.com/track/5shVwrNC71x30AJ6DKXDv4","youtubeMusic":"https://music.youtube.com/watch?v=oYlbpiFVRqs","role":"Composer / 작곡, 편곡","artistOrder":6,"artistSortIndex":1,"releaseType":"EP"},{"id":"hoti-05","order":5,"artistName":"HOTI","listTitle":"슈퍼스타의 길","yearLabel":"2024","trackTitle":"슈퍼스타의 길","releaseTitle":"물방울 호곰이","releaseDate":"2024-10-11","spotify":"https://open.spotify.com/track/5OuKObi8xvT5SKZdZ9Qqj4","youtubeMusic":"https://music.youtube.com/watch?v=-AagZPBmh1w","role":"Composer / 작곡, 편곡","artistOrder":5,"artistSortIndex":1,"releaseType":"EP"},{"id":"hoti-04","order":6,"artistName":"HOTI","listTitle":"캡틴 호","yearLabel":"2024","trackTitle":"캡틴 호","releaseTitle":"캡틴 호","releaseDate":"2024-05-17","spotify":"https://open.spotify.com/track/2UMaJdc2F94a4tKwTfJrBU","youtubeMusic":"https://music.youtube.com/watch?v=cpdTx1RB4KU","role":"Composer / 작곡, 편곡","artistOrder":4,"artistSortIndex":1,"releaseType":"EP"},{"id":"hoti-03","order":7,"artistName":"HOTI","listTitle":"산타는 푸돌이","yearLabel":"2023","trackTitle":"산타는 푸돌이","releaseTitle":"지금은 몽이","releaseDate":"2023-11-29","spotify":"https://open.spotify.com/track/6x24twW0KBzMXBShF8ULNc","youtubeMusic":"https://music.youtube.com/watch?v=7S84q6Nx9rU","role":"Composer / 작곡, 편곡","artistOrder":3,"artistSortIndex":1,"releaseType":"EP"},{"id":"hoti-02","order":9,"artistName":"HOTI","listTitle":"그냥 호댄스","yearLabel":"2023","trackTitle":"그냥 호댄스","releaseTitle":"그냥 호댄스","releaseDate":"2023-09-27","spotify":"https://open.spotify.com/track/1MotHn6eC2ZyGYWzHnYJqz","youtubeMusic":"https://music.youtube.com/watch?v=NdTJezVeGMU","role":"Composer / 작곡, 편곡","artistOrder":2,"artistSortIndex":1,"releaseType":"EP"},{"id":"hoti-01","order":10,"artistName":"HOTI","listTitle":"호곰이 리모컨","yearLabel":"2023","trackTitle":"호곰이 리모컨","releaseTitle":"푸돌이가 방에 들어가신다","releaseDate":"2023-07-07","spotify":"https://open.spotify.com/track/2Lh7NXH6xsz1uZTKIiNGyU","youtubeMusic":"https://music.youtube.com/watch?v=XgZt7oMEVF0","role":"Composer / 작곡, 편곡","artistOrder":1,"artistSortIndex":1,"releaseType":"EP"}]</script>
+<script id="archive-data" type="application/json">[{"id":"xdeul-bungee-jump","order":1,"listTitle":"연극 [X들의 번지점프]","yearLabel":"2026","eyebrow":"프로젝트 비비(BB) · 플랫폼74","headerTitle":"연극 [X들의 번지점프]","metaRows":[{"label":"PERIOD","value":"06.11 — 06.21.2026"},{"label":"VENUE","value":"플랫폼74"},{"label":"CATEGORY","value":"Archive"},{"label":"ROLE","value":"Music Director / Composition, Sound Design"}],"aboutKr":"프로젝트 비비(BB) 주최·주관 연극 [X들의 번지점프] - 음악감독 / 작곡, 사운드 디자인","aboutEn":"Music director for the play '[X들의 번지점프]' (X's Bungee Jump), presented by Project BB — composition and sound design.","note":"프로젝트 비비(BB) · 06.11 — 06.21.2026 · 플랫폼74","videos":[],"images":[{"src":"images/xdeul-bungee-jump/01.jpg","alt":"연극 [X들의 번지점프] 공식 포스터 1","poster":true},{"src":"images/xdeul-bungee-jump/02.jpg","alt":"연극 [X들의 번지점프] 공식 포스터 2","poster":true}]},{"id":"actor-polarbear-fish","order":2,"listTitle":"연극 [배우, 북극곰, 그리고 물고기들]","yearLabel":"2025","eyebrow":"프로젝트 비비(BB) · 나온씨어터","headerTitle":"연극 [배우, 북극곰, 그리고 물고기들]","metaRows":[{"label":"PERIOD","value":"08.07 — 08.17.2025"},{"label":"VENUE","value":"나온씨어터"},{"label":"CATEGORY","value":"Archive"},{"label":"ROLE","value":"Music Director / Composition, Sound Design, Sound Operator"}],"aboutKr":"2025년 한국문화예술위원회 청년예술가 도약지원 선정작, 프로젝트 비비(BB) 주최·주관 연극 [배우, 북극곰, 그리고 물고기들] - 음악감독 / 작곡, 사운드 디자인, 음향 오퍼레이터","aboutEn":"Music director for the play '배우, 북극곰, 그리고 물고기들' (Actor, Polar Bear, and Fish), presented by Project BB as part of the 2025 ARKO Young Artist Leap Support Program — composition, sound design, and live sound operation.","note":"프로젝트 비비(BB) · 08.07 — 08.17.2025 · 나온씨어터","videos":[],"images":[{"src":"images/actor-polarbear-fish/01.jpg","alt":"연극 [배우, 북극곰, 그리고 물고기들] 공식 포스터","poster":true}]},{"id":"void-function","order":3,"listTitle":"Void Function","yearLabel":"2025","eyebrow":"Void Function · 강화도 폐교회","headerTitle":"Void Function","metaRows":[{"label":"DATE","value":"05.30.2025"},{"label":"VENUE","value":"강화도 폐교회"},{"label":"CATEGORY","value":"Media Facade"},{"label":"ROLE","value":"Music"},{"label":"COLLABORATION","value":"김동한 (Visual)"}],"aboutKr":"강화도 폐교회에서 진행한 미디어파사드 작품 [Void Function] - Music (Visual: 김동한)","aboutEn":"Media facade artwork 'Void Function' at an abandoned church in Ganghwa Island — music by Juseong Yang, visuals by Donghan Kim.","note":"Void Function · 05.30.2025 · 강화도 폐교회","videos":[{"label":"01","id":"1aWyB5rSpsw"}],"images":[{"src":"images/void-function/01.jpg","alt":"Void Function 촬영지 — 강화도 폐교회 전경","poster":false},{"src":"images/void-function/02.jpg","alt":"Void Function 미디어파사드 프로젝션 테스트","poster":false}]},{"id":"hitchhiker-closing-party","order":4,"listTitle":"[서울별을 여행하는 히치하이커] Closing Party","yearLabel":"2023","eyebrow":"서울별을 여행하는 히치하이커 · 서울시청 시민청 갤러리","headerTitle":"[서울별을 여행하는 히치하이커] Closing Party — Audiovisual Live Performance","metaRows":[{"label":"DATE","value":"09.16.2023"},{"label":"VENUE","value":"서울시청 시민청 갤러리"},{"label":"CATEGORY","value":"Archive"},{"label":"ROLE","value":"Music"},{"label":"COLLABORATION","value":"김동한 (Visual)"}],"aboutKr":"전시 [서울별을 여행하는 히치하이커] 클로징 파티 오디오비주얼 라이브 퍼포먼스 - Music (Visual: 김동한)","aboutEn":"Audiovisual live performance for the closing party of '서울별을 여행하는 히치하이커' at Seoul City Hall Citizens Hall Gallery — music by Juseong Yang, visuals by Donghan Kim.","note":"서울별을 여행하는 히치하이커 · 09.16.2023 · 서울시청 시민청 갤러리","videos":[{"label":"01","id":"yld8ayDiE_U"}],"images":[{"src":"images/hitchhiker-closing-party/01.jpg","alt":"서울별을 여행하는 히치하이커 전시 포스터","poster":true}]},{"id":"beyond-the-mechanism","order":5,"listTitle":"[Beyond the Mechanism] 보다 보이다 듣다 들리다","yearLabel":"2023","eyebrow":"Beyond the Mechanism · 서울과학기술대학교 목산갤러리","headerTitle":"[Beyond the Mechanism] 보다 보이다 듣다 들리다","metaRows":[{"label":"DATE","value":"05.08 — 05.26.2023"},{"label":"VENUE","value":"서울과학기술대학교 백주년 기념관 목산갤러리"},{"label":"CATEGORY","value":"Sound, Audio Visual, Music, Installation"},{"label":"ROLE","value":"Music"},{"label":"COLLABORATION","value":"김동한 (Visual)"}],"aboutKr":"서울과학기술대학교 목산갤러리 전시 [Beyond the Mechanism] 참여작 [보다 보이다 듣다 들리다] - Music (Visual: 김동한)","aboutEn":"Sound, audiovisual, music, and installation piece '보다 보이다 듣다 들리다', exhibited as part of 'Beyond the Mechanism' at Moksan Gallery, Seoul National University of Science and Technology — music by Juseong Yang, visuals by Donghan Kim.","note":"Beyond the Mechanism · 05.08 — 05.26.2023 · 서울과학기술대학교 목산갤러리","videos":[],"soundcloud":"https://soundcloud.com/jason_yang/60h4v5wzthg8?si=75a21beaddbe459aa68e900af06573c7&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing","images":[{"src":"images/beyond-the-mechanism/01.jpg","alt":"Beyond the Mechanism 전시 포스터","poster":true},{"src":"images/beyond-the-mechanism/02.jpg","alt":"보다 보이다 듣다 들리다 전시 전경 1","poster":false},{"src":"images/beyond-the-mechanism/03.jpg","alt":"보다 보이다 듣다 들리다 전시 전경 2","poster":false},{"src":"images/beyond-the-mechanism/04.jpg","alt":"보다 보이다 듣다 들리다 전시 전경 3","poster":false},{"src":"images/beyond-the-mechanism/05.jpg","alt":"보다 보이다 듣다 들리다 설치 디테일","poster":false},{"src":"images/beyond-the-mechanism/06.jpg","alt":"보다 보이다 듣다 들리다 전시 전경 4","poster":false}]},{"id":"dongguk-conflict-expression","order":6,"listTitle":"표현 충돌 (A Conflict of Expression)","yearLabel":"2023","eyebrow":"동국대학교 정각원","headerTitle":"표현 충돌 (A Conflict of Expression)","metaRows":[{"label":"DATE","value":"04.22.2023"},{"label":"VENUE","value":"동국대학교 정각원"},{"label":"CATEGORY","value":"Archive"},{"label":"ROLE","value":"Music"},{"label":"COLLABORATION","value":"김동한 (Visual)"}],"aboutKr":"동국대학교 정각원 라이브 퍼포먼스 [표현 충돌 (A Conflict of Expression)] - Music (Visual: 김동한)","aboutEn":"Live audiovisual performance '[A Conflict of Expression]' at Jeonggangwon, Dongguk University — music by Juseong Yang, visuals by Donghan Kim.","note":"04.22.2023 · 동국대학교 정각원","videos":[{"label":"01","id":"pso2q5YaUVI"}],"images":[{"src":"images/dongguk-conflict-expression/01.jpg","alt":"표현 충돌 라이브 퍼포먼스 프로젝션 연출","poster":false},{"src":"images/dongguk-conflict-expression/02.jpg","alt":"표현 충돌 라이브 퍼포먼스 현장 1","poster":false},{"src":"images/dongguk-conflict-expression/03.jpg","alt":"표현 충돌 라이브 퍼포먼스 현장 2","poster":false},{"src":"images/dongguk-conflict-expression/04.jpg","alt":"표현 충돌 라이브 퍼포먼스 현장 3","poster":false},{"src":"images/dongguk-conflict-expression/05.jpg","alt":"표현 충돌 라이브 퍼포먼스 현장 4","poster":false},{"src":"images/dongguk-conflict-expression/06.jpg","alt":"표현 충돌 라이브 퍼포먼스 현장 5","poster":false}]},{"id":"union-artfair-blacklot","order":7,"listTitle":"UNION ART FAIR X BLACKLOT - Non-Fungible Data & Incomplete Datalization","yearLabel":"2022","eyebrow":"UNION ART FAIR X BLACKLOT · 서울옥션 강남센터","headerTitle":"UNION ART FAIR X BLACKLOT - Non-Fungible Data & Incomplete Datalization","metaRows":[{"label":"DATE","value":"12.29.2022"},{"label":"VENUE","value":"서울옥션 강남센터"},{"label":"CATEGORY","value":"Archive"},{"label":"ROLE","value":"Music"},{"label":"COLLABORATION","value":"김동한 (Visual)"}],"aboutKr":"UNION ART FAIR X BLACKLOT 오프닝 오디오비주얼 라이브 퍼포먼스 [대체불가 데이터 & 불완전한 데이터화] - Music (Visual: 김동한)","aboutEn":"Audiovisual live performance '[Non-Fungible Data & Incomplete Datalization]' for the UNION ART FAIR X BLACKLOT opening at Seoul Auction Gangnam Center — music by Juseong Yang, visuals by Donghan Kim.","note":"UNION ART FAIR X BLACKLOT · 12.29.2022 · 서울옥션 강남센터","videos":[{"label":"01","id":"Xq9g6Ub6dEQ"}],"images":[{"src":"images/union-artfair-blacklot/01.jpg","alt":"UNION ART FAIR X BLACKLOT 공식 포스터","poster":true},{"src":"images/union-artfair-blacklot/02.jpg","alt":"UNION ART FAIR X BLACKLOT 오디오비주얼 라이브 퍼포먼스 현장 1","poster":false},{"src":"images/union-artfair-blacklot/03.jpg","alt":"UNION ART FAIR X BLACKLOT 오디오비주얼 라이브 퍼포먼스 현장 2","poster":false},{"src":"images/union-artfair-blacklot/04.jpg","alt":"UNION ART FAIR X BLACKLOT 오디오비주얼 라이브 퍼포먼스 현장 3","poster":false}]},{"id":"ggum-teul","order":8,"listTitle":"연극 [꿈-틀]","yearLabel":"2021","eyebrow":"MOSAIC 5th FESTIVAL · 연희예술극장","headerTitle":"연극 [꿈-틀]","metaRows":[{"label":"PERIOD","value":"05.14 — 05.16.2021"},{"label":"VENUE","value":"연희예술극장"},{"label":"CATEGORY","value":"Archive"},{"label":"ROLE","value":"Music Director / Composition, Sound Design, Sound Operator"}],"aboutKr":"제 5회 모자이크 연극 페스티벌 [꿈-틀] - 음악감독 / 작곡, 사운드 디자인, 음향 오퍼레이터","aboutEn":"Music director for the play [Ggum-teul], staged as part of MOSAIC 5th Festival — composition, sound design, and live sound operation.","note":"MOSAIC 5th Festival · 05.14 — 05.16.2021 · 연희예술극장","videos":[],"images":[{"src":"images/ggum-teul/01.jpg","alt":"연극 [꿈-틀] 공식 포스터","poster":true}]}]</script>
+<script id="press-data" type="application/json">[{"date":"2023","title":"Beyond the Mechanism","url":"https://art.seoultech.ac.kr/exhi/past/?mode=intro&idx=74"},{"date":"2025","title":"Ayala Malls Exhibition 〈Eternal Touches〉 (Philippines)","url":"https://www.gpkorea.com/news/articleView.html?idxno=125641"},{"date":"2026","title":"Jogyesa Media Art Performance 〈Gapi〉","url":"https://www.newswire.co.kr/newsRead.php?no=1040277"}]</script>
+<script id="cv-extra-work-data" type="application/json">[{"year":"2026","title":"a:museum Ayala Malls Manila Bay - <Bari>","role":"국악편곡, 현장믹스","insertBeforeId":"seoullight2025"},{"year":"2025","title":"a:museum Ayala Malls Manila Bay - <Eternal Touches>","role":"음악감독, 현장믹스","insertBeforeId":"lotte"},{"year":"2024","title":"신풍역 비스타동원 청년주택 미디어아트","role":"","insertBeforeId":"samsung"}]</script>
+<script>
+{
+// 영상·음원을 페이지 안에서 재생한다. false면 외부 링크로만 연다
+const LIVE = true;
+const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const read = (id) => JSON.parse($('#' + id).textContent);
+const pad = (n) => String(n).padStart(2, '0');
+const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const mixed = (s) => esc(s).replace(/(\([^)]*\))/g, '<span class="sub">$1</span>');
+const stripFeat = (s) => s.replace(/\s*\(\s*feat\.?[^)]*\)\s*$/i, '').trim();
+const byOrder = (a, b) => a.order - b.order;
+const WORK = read('projects-data').sort(byOrder), ARCHIVE = read('archive-data').sort(byOrder), PRESS = read('press-data');
+const RELEASED_ARTIST_ORDER = ['윤담백(YOON DAMBECC)', 'HOTI'];
+const rank = (t) => (RELEASED_ARTIST_ORDER.indexOf(t.artistName) + 1) || 99;
+const RELEASED = read('released-data').sort((a, b) => rank(a) - rank(b) || b.releaseDate.localeCompare(a.releaseDate));
+const CATS = [
+  { key: 'work', name: 'Commissioned Work', list: WORK, big: true },
+  { key: 'released', name: 'Released', list: RELEASED },
+  { key: 'archive', name: 'Archive', list: ARCHIVE }
+];
+
+// ---------- 메인 ----------
+$('#track').innerHTML = '<img src="images/site/wordmark.png" alt="">'.repeat(40);
+const row = (c, p, n) => `<li><a class="row" href="#${c.key}/${p.id}"><span class="n s">${pad(n)}</span><span class="t">${mixed(p.trackTitle || p.listTitle)}</span><span class="y s">${esc(p.yearLabel)}</span></a></li>`;
+$('#work').innerHTML = CATS.map((c) => {
+  let body;
+  if (c.key === 'released') body = [...new Set(c.list.map((t) => t.artistName))].map((a) => `<h3 class="artist">${mixed(a)}</h3><ol>${c.list.filter((t) => t.artistName === a).map((t) => row(c, t, t.artistOrder)).join('')}</ol>`).join('');
+  else body = `<ol>${c.list.map((p, i) => row(c, p, i + 1)).join('')}</ol>`;
+  return `<section class="cat ${c.key}${c.big ? ' big' : ''}"><header><h2>${c.name}</h2><span class="s">${pad(c.list.length)} TRACKS &nbsp;↓ SORTED: NEWEST FIRST</span></header>${body}</section>`;
+}).join('');
+const rows = $$('.row'), flat = CATS.flatMap((c) => c.list.map((p, i) => ({ c, i })));
+
+// ---------- 재생 헤드: 기준선을 지나는 트랙이 켜진다. 마우스를 실제로 움직이면 마우스가 우선 ----------
+let now = -1, home = true;
+// Released는 목록에 보이는 번호 그대로, 아티스트별로 센다
+const label = (c, i) => {
+  const t = c.list[i], own = c.key === 'released';
+  return `<i>${own ? esc(t.artistName.replace(/\(.*/, '')) : c.name}</i><b>${pad(own ? t.artistOrder : i + 1)} / ${pad(own ? c.list.filter((x) => x.artistName === t.artistName).length : c.list.length)}</b>`;
+};
+function light(n) {
+  if (n === now) return;
+  if (rows[now]) rows[now].classList.remove('now');
+  now = n;
+  if (rows[n]) rows[n].classList.add('now');
+  $('#work').classList.toggle('playing', n >= 0);
+  $('#where').innerHTML = n < 0 ? '' : label(flat[n].c, flat[n].i);
+}
+function track() {
+  if (!home) return;
+  if (scrollY < 5) return light(-1);
+  const line = Math.min(innerHeight * .45, rows[0].getBoundingClientRect().top + scrollY);
+  if (rows[rows.length - 1].getBoundingClientRect().bottom < line - 60) return light(-1);
+  let n = -1;
+  rows.forEach((r, i) => { if (r.getBoundingClientRect().top <= line) n = i; });
+  light(n);
+}
+let px = 0, py = 0;
+addEventListener('scroll', track, { passive: true });
+addEventListener('resize', track);
+$('#work').addEventListener('mousemove', (e) => {
+  if (e.clientX === px && e.clientY === py) return;
+  px = e.clientX; py = e.clientY;
+  const r = e.target.closest('.row'); if (r) light(rows.indexOf(r));
+});
+$('#work').addEventListener('mouseleave', track);
+$('#work').addEventListener('focusin', (e) => { const r = e.target.closest('.row'); if (r && r.matches(':focus-visible')) light(rows.indexOf(r)); });
+
+$('#year').textContent = new Date().getFullYear();
+const t0 = Date.now();
+setInterval(() => { const s = Math.floor((Date.now() - t0) / 1000); $('#tc').textContent = [s / 3600, s % 3600 / 60, s % 60].map((v) => pad(Math.floor(v))).join(':'); }, 1000);
+
+// ---------- 상세 ----------
+const link = (href, text) => `<a class="ul" href="${href}" target="_blank" rel="noopener"><span>${text} ↗</span></a>`;
+function video(v, still, title, many) {
+  const cls = `vid${v.vertical ? ' tall' : ''}`, cap = many ? `<span class="s">${esc(v.label)}</span>` : '';
+  if (LIVE) return `<div class="${cls}"><span class="scr"><iframe src="https://www.youtube.com/embed/${v.id}?rel=0&modestbranding=1" title="${esc(title)}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></span>${cap}<a class="ul s" href="https://youtu.be/${v.id}" target="_blank" rel="noopener"><span>Watch on YouTube ↗</span></a></div>`;
+  return `<a class="${cls}" href="https://youtu.be/${v.id}" target="_blank" rel="noopener" aria-label="${esc(title)} 영상 보기"><span class="scr">${still ? `<img src="${still}" alt="">` : '<em>YouTube에서 보기 ↗</em>'}<i></i></span>${cap}</a>`;
+}
+const facts = (list) => `<dl class="f">${list.map(([k, v]) => `<div><dt class="s">${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
+const stills = (imgs) => imgs.length ? `<div class="stills${imgs.every((m) => m.poster) ? ' posters' : ''}">${imgs.map((m) => `<div${m.poster ? ' class="p"' : ''}><img loading="lazy" src="${m.src}" alt="${esc(m.alt)}"></div>`).join('')}</div>` : '';
+// 예전 상세의 머리글과 메모에만 있던 정보
+const EXTRA = { samsung: [['MEDIA', 'Instagram Ad']], jeonju: [['TITLE', '빛의 동행']], 'xdeul-bungee-jump': [['PRESENTED BY', '프로젝트 비비(BB)']], 'actor-polarbear-fish': [['PRESENTED BY', '프로젝트 비비(BB)']], 'ggum-teul': [['EVENT', 'MOSAIC 5th Festival']] };
+
+function drawProject(p) {
+  const roles = p.metaRows.filter((m) => m.label === 'ROLE').map((m) => m.value);
+  const f = [];
+  const client = p.eyebrow.match(/^CLIENT · (.+)$/);
+  if (client) f.push(['CLIENT', client[1]]);
+  f.push(...(EXTRA[p.id] || []));
+  p.metaRows.forEach((m) => { if (m.label !== 'ROLE' && !['Commissioned Work', 'Archive'].includes(m.value)) f.push([m.label, m.value]); });
+  if (roles.length > 1) f.push(['ROLE', roles.join('<br>')]);
+  const still = (p.images.find((m) => !m.poster) || {}).src;
+  const media = [];
+  if (p.videos.length) media.push(`<div class="vids out">${p.videos.map((v, i) => video(v, i ? '' : still, p.headerTitle, p.videos.length > 1)).join('')}</div>`);
+  if (p.soundcloud) media.push(LIVE ? `<iframe class="out" width="100%" height="166" style="border:0" allow="autoplay" src="https://w.soundcloud.com/player/?url=${encodeURIComponent(p.soundcloud)}&color=%23ff3b30&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false" title="SoundCloud"></iframe>` : `<div class="out">${link(p.soundcloud, 'SoundCloud에서 듣기')}</div>`);
+  const first = !p.videos.length; // 영상이 없으면 스틸이 결과물이다
+  if (first) media.push(`<div class="out">${stills(p.images)}</div>`);
+  const people = (c) => c.people.map((q) => `<span>${esc(q.name)}${[].concat(q.instagram || []).map((g) => ` <a class="s" href="https://www.instagram.com/${g}/" target="_blank" rel="noopener">@${esc(g)}</a>`).join('')}</span>`).join('');
+  return `<h1>${p.headerTitle}</h1><p class="role">${roles[0]}</p>${media.join('')}
+<div class="info"><div><p>${p.aboutKr}</p><p lang="en">${p.aboutEn}</p>${p.instagram ? link(p.instagram, 'Instagram에서 보기') : ''}</div>${facts(f)}</div>
+${first ? '' : stills(p.images)}
+${p.credits ? `<div class="cr"><h2>Credits</h2>${p.credits.map((g) => `<section>${g.title ? `<h3>${esc(g.title)} <span class="s">${esc(g.subtitle)}</span></h3>` : ''}${facts(g.items.map((c) => [esc(c.role), people(c)]))}</section>`).join('')}</div>` : ''}`;
+}
+function drawTrack(t) {
+  const [y, m, d] = t.releaseDate.split('-'), yt = (t.youtubeMusic.match(/v=([^&]+)/) || [])[1], sp = (t.spotify.match(/track\/(\w+)/) || [])[1];
+  return `<h1>${mixed(t.trackTitle)}</h1><p class="role">${esc(t.role)}</p>
+<div class="vids out">${video({ id: yt }, '', t.trackTitle)}</div>
+<div style="margin-top:16px;max-width:420px">${LIVE ? `<iframe src="https://open.spotify.com/embed/track/${sp}?utm_source=generator" width="100%" height="152" style="border:0;border-radius:12px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="Spotify"></iframe>` : link(t.spotify, 'Spotify에서 듣기')}</div>
+<div class="info">${facts([['ARTIST', mixed(t.artistName)], [t.releaseType.toUpperCase(), esc(stripFeat(t.releaseTitle))], ['RELEASE DATE', `${m}.${d}.${y}`]])}</div>`;
+}
+function renderCVDetail() {
+  // 사이트에는 없고 CV에만 넣는 작업. sortOrder 1.5는 1번과 2번 사이
+  const CV_EXTRA_COMMISSIONED = [
+    { sortOrder: 1.5, yearLabel: '2026', title: 'a:museum Ayala Malls Manila Bay - <Bari>', roles: ['국악편곡, 현장믹스'] },
+    { sortOrder: 4.5, yearLabel: '2025', title: 'a:museum Ayala Malls Manila Bay - <Eternal Touches>', roles: ['음악감독, 현장믹스'] },
+    { sortOrder: 7.5, yearLabel: '2024', title: '신풍역 비스타동원 청년주택 미디어아트', roles: [] }
+  ];
+  const li = (y, t, more = '') => `<li><span class="s">${y}</span><div>${t}${more}</div></li>`;
+  const work = [...WORK.map((p) => ({ sortOrder: p.order, yearLabel: p.yearLabel, title: p.listTitle, roles: p.metaRows.filter((m) => m.label === 'ROLE').map((m) => m.value) })), ...CV_EXTRA_COMMISSIONED].sort((a, b) => a.sortOrder - b.sortOrder).map((p) => li(esc(p.yearLabel), mixed(p.title), p.roles.map((r) => `<span class="s">${r}</span>`).join('')));
+  const rel = RELEASED_ARTIST_ORDER.map((a) => { const l = RELEASED.filter((t) => t.artistName === a), ys = l.map((t) => t.releaseDate.slice(0, 4)).sort(); return li(ys[0] === ys[ys.length - 1] ? ys[0] : `${ys[0]}–${ys[ys.length - 1]}`, `${mixed(a)} — ${l.length} tracks (Composer)`); });
+  const press = [...PRESS].sort((a, b) => b.date.localeCompare(a.date)).map((p) => li(esc(p.date.slice(0, 4)), mixed(p.title), p.url ? `<a class="s" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url)}</a>` : ''));
+  const sec = (h, l) => `<section><h2>${h}</h2><ul>${l.join('')}</ul></section>`;
+  return `<div class="cv"><h1>Curriculum Vitae</h1><p class="role">양주성 Juseong Yang</p>${sec('Education', [li('2017–2023', 'B.M. Music Composition | Chung-Ang University')])}${sec('Commissioned Work', work)}${sec('Released Music', rel)}${sec('Archive — Exhibition / Performance', ARCHIVE.map((p) => li(esc(p.yearLabel), mixed(p.listTitle))))}${sec('Press &amp; Media Coverage', press)}</div>`;
+}
+
+// ---------- 화면 이동 ----------
+let kept = null, last = '', entry = '', opened = false;
+function route() {
+  const h = location.hash.slice(1), [key, id] = h.split('/'), c = CATS.find((x) => x.key === key), i = c && id ? c.list.findIndex((p) => p.id === id) : -1;
+  const sub = i >= 0 || h === 'cv';
+  if (opened && home && sub) { kept = scrollY; entry = h; } // 공유 링크로 바로 연 경우는 제외
+  opened = true;
+  const wasSub = !home; home = !sub;
+  $('#intro').hidden = $('#home').hidden = sub; $('#detail').hidden = $('#back').hidden = !sub;
+  $('#rec').hidden = sub;
+  if (sub) {
+    const n = i >= 0 ? c.list[(i + 1) % c.list.length] : null;
+    $('#detail').innerHTML = `<div class="d">${n ? (c.key === 'released' ? drawTrack(c.list[i]) : drawProject(c.list[i])) : renderCVDetail()}${n ? `<a class="next" href="#${c.key}/${n.id}"><span class="s">다음 트랙 →</span><b>${mixed(n.trackTitle || n.listTitle)}</b></a>` : ''}</div>`;
+    $('#where').innerHTML = n ? label(c, i) : 'CV';
+    document.title = (n ? c.list[i].listTitle : 'CV') + ' — 양주성';
+    last = h; scrollTo({ top: 0, behavior: 'instant' });
+    return;
+  }
+  document.title = '양주성 — Producer / Music Director';
+  now = -2; light(-1);
+  if (wasSub && !h) {
+    // 들어간 작품에서 바로 나오면 보던 위치로, 다음 트랙으로 옮겨 갔으면 그 트랙으로 돌아간다
+    const r = $(`.row[href="#${last}"]`);
+    if (kept !== null && (last === entry || !r)) scrollTo({ top: kept, behavior: 'instant' });
+    else if (r) r.scrollIntoView({ block: 'center', behavior: 'instant' });
+  } else if (h && $('#' + CSS.escape(h))) $('#' + CSS.escape(h)).scrollIntoView({ behavior: 'instant' });
+  track();
+}
+$('#back').onclick = (e) => { e.preventDefault(); location.hash = ''; };
+addEventListener('hashchange', route);
+route();
+}
+</script>
+</body>
+</html>
