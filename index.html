@@ -278,17 +278,21 @@ function drawTrack(t) {
 function renderCVDetail() {
   // 사이트에는 없고 CV에만 넣는 작업. sortOrder 1.5는 1번과 2번 사이
   const CV_EXTRA_COMMISSIONED = [
-    { sortOrder: 0.5, yearLabel: '2026', title: '[2026 Next Creative Seoul] 숨쉬는 DDP', roles: ['Music &amp; Sound Design'] },
     { sortOrder: 1.5, yearLabel: '2026', title: 'a:museum Ayala Malls Manila Bay - <Bari>', roles: ['국악편곡, 현장믹스'] },
     { sortOrder: 4.5, yearLabel: '2025', title: 'a:museum Ayala Malls Manila Bay - <Eternal Touches>', roles: ['음악감독, 현장믹스'] },
     { sortOrder: 7.5, yearLabel: '2024', title: '신풍역 비스타동원 청년주택 미디어아트', roles: [] }
   ];
+  // Archive도 같은 방식. sortOrder 0.5는 1번 앞
+  const CV_EXTRA_ARCHIVE = [
+    { sortOrder: 0.5, yearLabel: '2026', title: '[2026 Next Creative Seoul] 숨쉬는 DDP' }
+  ];
   const li = (y, t, more = '') => `<li><span class="s">${y}</span><div>${t}${more}</div></li>`;
   const work = [...WORK.map((p) => ({ sortOrder: p.order, yearLabel: p.yearLabel, title: p.listTitle, roles: p.metaRows.filter((m) => m.label === 'ROLE').map((m) => m.value) })), ...CV_EXTRA_COMMISSIONED].sort((a, b) => a.sortOrder - b.sortOrder).map((p) => li(esc(p.yearLabel), mixed(p.title), p.roles.map((r) => `<span class="s">${r}</span>`).join('')));
+  const archive = [...ARCHIVE.map((p) => ({ sortOrder: p.order, yearLabel: p.yearLabel, title: p.listTitle })), ...CV_EXTRA_ARCHIVE].sort((a, b) => a.sortOrder - b.sortOrder).map((p) => li(esc(p.yearLabel), mixed(p.title)));
   const rel = RELEASED_ARTIST_ORDER.map((a) => { const l = RELEASED.filter((t) => t.artistName === a), ys = l.map((t) => t.releaseDate.slice(0, 4)).sort(); return li(ys[0] === ys[ys.length - 1] ? ys[0] : `${ys[0]}–${ys[ys.length - 1]}`, `${mixed(a)} — ${l.length} tracks (Composer)`); });
   const press = [...PRESS].sort((a, b) => b.date.localeCompare(a.date)).map((p) => li(esc(p.date.slice(0, 4)), mixed(p.title), p.url ? `<a class="s" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url)}</a>` : ''));
   const sec = (h, l) => `<section><h2>${h}</h2><ul>${l.join('')}</ul></section>`;
-  return `<div class="cv"><h1>Curriculum Vitae</h1><p class="role">양주성 Juseong Yang</p>${sec('Education', [li('2017–2023', 'B.M. Music Composition | Chung-Ang University')])}${sec('Commissioned Work', work)}${sec('Released Music', rel)}${sec('Archive — Exhibition / Performance', ARCHIVE.map((p) => li(esc(p.yearLabel), mixed(p.listTitle))))}${sec('Press &amp; Media Coverage', press)}</div>`;
+  return `<div class="cv"><h1>Curriculum Vitae</h1><p class="role">양주성 Juseong Yang</p>${sec('Education', [li('2017–2023', 'B.M. Music Composition | Chung-Ang University')])}${sec('Commissioned Work', work)}${sec('Released Music', rel)}${sec('Archive — Exhibition / Performance', archive)}${sec('Press &amp; Media Coverage', press)}</div>`;
 }
 
 // ---------- 화면 이동 ----------
